@@ -1,0 +1,192 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+:root {
+--bg: #faf3e7;
+--fg: #0f0f0f;
+--accent: #f6c94d;
+--muted: #6b6357;
+--line: #e6dcc7;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+/* style.css */
+body {
+  background: #105666;
+  margin: 0;
+  padding: 0;
+}
+body {background-color: #105666;
+    font-family: 'Inter', system-ui, sans-serif;
+min-height: 100vh;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+padding: 32px 24px;
+letter-spacing: 0.01em;
+     }
+
+.tagline {
+  font-family: 'playfair display',serif;
+}
+
+.hero {
+max-width: 560px;
+width: 100%;
+text-align: center;
+display: flex;
+flex-direction: column;
+align-items: center;
+gap: 20px;
+  
+}
+
+.logo {
+border-radius: 50%;
+border: 1px solid var(--line);
+}
+
+.countdown-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+
+.countdown-box {
+    /* Efek Kaca */
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    
+    /* Styling Kartu */
+    padding: 20px;
+    border-radius: 16px;
+    min-width: 100px;
+    text-align: center;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+.countdown-number {
+    font-size: 3rem;
+    font-weight: 700;
+    color: #ffffff;
+  display: block;
+}
+
+.countdown-label {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: #e0e0e0;
+}
+.brand {
+    font-family: 'Henny Penny', system-ui;
+    font-size: 5rem;
+    color: lightpink;
+}
+.tagline{ color: floralwhite;
+        font-size: 15px;
+line-height: 1.7;
+max-width: 440px;
+        }
+.kamingsun {
+  font-family: 'Playfair Display', serif;
+font-style: italic;
+font-weight: 400;
+color: antiquewhite;
+font-size: 18px;
+letter-spacing: 0.3em;
+text-transform: uppercase;
+}
+
+.social{ color: cream;
+  display: flex; gap: 12px;    }
+
+.launch {
+display: inline-block; /* Biar background-nya pas seukuran teks */
+    background-color: rgba(254, 243, 231, 0.15); /* Background krem transparan */
+    color: #faf3e7; /* Warna teks diganti krem terang biar kontras */
+    padding: 6px 16px; /* Jarak teks ke batas background */
+    border-radius: 20px; /* Bikin ujungnya melingkung halus */
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+.launch span {
+    color: #ecc4c3; /* Warna pink soft atau gold sesuai seleramu */
+    font-weight: 700;
+}
+.signup label{
+  display: inline-block;
+    background-color: rgba(0, 0, 0, 0.2); /* Background hitam transparan halus */
+    color: #ffffff; /* Ubah ke putih bersih biar kebaca jelas */
+    padding: 4px 12px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    margin-top: 25px;
+    margin-bottom: 12px;
+}
+
+.signup input[type="email"] {
+flex: 1;
+padding: 12px 14px;
+border: 1px solid var(--line);
+background: #fff;
+font-family: inherit;
+font-size: 14px;
+color: lawngreen;
+border-radius: 4px;
+}
+
+.signup input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.signup button {
+padding: 12px 20px;
+background: #f29bb9;
+color: #f6ffea;
+border: none;
+font-family: inherit;
+font-size: 13px;
+letter-spacing: 0.1em;
+text-transform: uppercase;
+cursor: pointer;
+border-radius: 4px;
+transition: background 0.2s;
+}
+
+.signup button:hover { background: var(--accent); color: var(--fg); }
+
+
+
+.social {
+display: flex;
+gap: 14px;
+justify-content: center;
+margin-top: 8px;
+}
+.social a {
+color: #f6ffea;
+text-decoration: none;
+border: 1px solid #f6ffea;
+padding: 8px 18px;
+border-radius: 999px;
+font-size: 12px;
+letter-spacing: 0.1em;
+text-transform: uppercase;
+transition: all 0.2s;
+}
+.social a:hover { background: #fecc64; color: #a4303f }
+.footer {
+margin-top: 24px;
+font-size: 11px;
+color: #f6ffea;
+letter-spacing: 0.1em;
+text-transform: uppercase;
